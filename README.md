@@ -14,18 +14,14 @@
 
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding"/>
 
-```python
-class Swathi:
-    name     = "Swathi T"
-    location = "Salem, Tamil Nadu"
-    degree   = "B.Tech CSBS (2025-2029)"
-    stack    = ["Python", "Java", "C++", "JavaScript"]
-    currently_building = ["FlowChain AI"]
-    fun_fact = "372-day CodeChef streak"
+Hi, I'm **Swathi T** 👋
 
-    def motto(self):
-        return "Build, solve, repeat."
-```
+- 🎓 B.Tech CSBS student (2025–2029)
+- 📍 Salem, Tamil Nadu
+- 💻 I code in Python, Java, C++ and JavaScript
+- 🚀 Currently building **FlowChain AI** and active DSA Problem solver
+- 🔥 372-day CodeChef streak
+- ✨ Motto: Build, solve, repeat.
 
 <br clear="right"/>
 
