@@ -1,60 +1,48 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Swathi%20T&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=CSBS%20Student%20%7C%20AI%20and%20Web%20Developer&descAlignY=62&descSize=16" alt="Swathi T"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Swathi%20T&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=32&desc=CSBS%20Student%20%7C%20AI%20and%20Web%20Developer&descAlignY=62&descSize=16" alt="Swathi T"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=CSBS+Student+at+KIT+Coimbatore;Building+AI+with+Python+and+OpenCV;Java+%7C+DSA+%7C+Web+Development;372-Day+Streak+on+CodeChef" alt="Typing intro"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/swathi-t-a02b8a37b)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kit25csbsswathi@gmail.com)
-![Profile views](https://komarev.com/ghpvc/?username=kit25csbsswathi-max&style=flat-square&color=70a5fd)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/swathi-t-a02b8a37b)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kit25csbsswathi@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=kit25csbsswathi-max&style=for-the-badge&color=70a5fd)
 
 </div>
 
-## About Me
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=About%20Me&fontSize=34&fontColor=fff" alt="About Me"/>
 
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding"/>
 
-Hi, I'm **Swathi T** 👋
+### Hi there, I'm Swathi T 👋
 
-- 🎓 B.Tech CSBS student (2025–2029)
-- 📍 Salem, Tamil Nadu
-- 💻 I code in Python, Java, C++ and JavaScript
-- 🚀 Currently building **FlowChain AI** and active DSA Problem solver
-- 🔥 372-day CodeChef streak
-- ✨ Motto: Build, solve, repeat.
+**Turning ideas into working projects with AI and code** ✨
+
+🎓 &nbsp;**B.Tech CSBS** · KIT Coimbatore (2025–2029)
+
+📍 &nbsp;**Salem**, Tamil Nadu
+
+🚀 &nbsp;Building **FlowChain AI**, a green corridor for ambulances
+
+🔥 &nbsp;**372-day** CodeChef streak
+
+> 💡 *Build, solve, repeat.*
 
 <br clear="right"/>
 
-## Tech Stack
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=Tech%20Stack&fontSize=34&fontColor=fff" alt="Tech Stack"/>
 
-**Languages**<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<div align="center">
 
-**Frameworks and Libraries**<br/>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
-![YOLOv11](https://img.shields.io/badge/YOLOv11-111F68?style=flat-square&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css,js&theme=dark" alt="Python, Java, C, C++, HTML, CSS, JavaScript"/>
 
-**Databases**<br/>
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,opencv,mongodb,git,github,vscode&theme=dark" alt="Node.js, FastAPI, OpenCV, MongoDB, Git, GitHub, VS Code"/>
 
-**Tools**<br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logoColor=white)
-![SUMO](https://img.shields.io/badge/SUMO-2E7D32?style=flat-square&logoColor=white)
+**Also:** MediaPipe · NumPy · Leaflet · YOLOv11 · SUMO
 
-## GitHub Stats
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=GitHub%20Stats&fontSize=34&fontColor=fff" alt="GitHub Stats"/>
 
 <div align="center">
 <a href="https://github.com/kit25csbsswathi-max"><img height="170" src="https://github-stats-extended.vercel.app/api?username=kit25csbsswathi-max&show_icons=true&include_all_commits=true&icon_color=bf91f3&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&border_radius=10" alt="GitHub stats"/></a>
@@ -67,7 +55,7 @@ Hi, I'm **Swathi T** 👋
 <img src="https://github-profile-trophy.vercel.app/?username=kit25csbsswathi-max&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="Trophies"/>
 </div>
 
-## Experience
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=Experience&fontSize=34&fontColor=fff" alt="Experience"/>
 
 <details>
 <summary><b>InAmigos Foundation</b> | Web Development Intern | 25 May 2026 – 07 Jun 2026</summary>
@@ -80,20 +68,36 @@ Hi, I'm **Swathi T** 👋
 
 </details>
 
-## Featured Projects
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=Featured%20Projects&fontSize=34&fontColor=fff" alt="Featured Projects"/>
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/kit25csbsswathi-max">🚑 FlowChain AI</a></h3>
+<p align="center">Predictive green corridor for emergency vehicles (ongoing)</p>
+<p align="center"><code>YOLOv11</code> <code>LSTM</code> <code>FastAPI</code> <code>SUMO</code></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/kit25csbsswathi-max">👵 VigilantAI</a></h3>
+<p align="center">Offline elderly monitoring with fall detection and alerts</p>
+<p align="center"><code>Python</code> <code>OpenCV</code> <code>MediaPipe</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/kit25csbsswathi-max">🌾 RESYNTRA</a></h3>
+<p align="center">Material discovery from agricultural waste</p>
+<p align="center"><code>Python</code> <code>Machine Learning</code></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/kit25csbsswathi-max">💰 Smart Expense Tracker</a></h3>
+<p align="center">Console budget analyzer with reports and alerts</p>
+<p align="center"><code>Java</code> <code>OOP</code> <code>Collections</code></p>
+</td>
+</tr>
+</table>
 
-| Project | Stack | Highlights |
-|:--|:--|:--|
-| [**FlowChain AI**](https://github.com/kit25csbsswathi-max) (ongoing) | YOLOv11, OpenCV, LSTM, FastAPI, SUMO | Green corridor for ambulances, aiming to predict traffic 5–10 minutes ahead |
-| [**VigilantAI**](https://github.com/kit25csbsswathi-max/VIGILANT_AI_) | Python, OpenCV, MediaPipe, NumPy | Offline elderly monitoring: 4 postures and fall detection with alerts |
-| [**RESYNTRA**](https://github.com/kit25csbsswathi-max/resyntraa) | Python, Machine Learning | Material fingerprints and property prediction for agricultural waste |
-| [**Smart Expense Tracker**](https://github.com/kit25csbsswathi-max/Smart-Expense-Tracker) | Java, OOP, Collections | Console budget analyzer with category reports and budget alerts |
-
-</div>
-
-## Achievements
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=Achievements&fontSize=34&fontColor=fff" alt="Achievements"/>
 
 <div align="center">
 
@@ -124,7 +128,7 @@ Hi, I'm **Swathi T** 👋
 
 </details>
 
-## Education
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=Education&fontSize=34&fontColor=fff" alt="Education"/>
 
 <div align="center">
 
@@ -134,7 +138,7 @@ Hi, I'm **Swathi T** 👋
 
 </div>
 
-## Currently Working On
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=Currently%20Working%20On&fontSize=34&fontColor=fff" alt="Currently Working On"/>
 
 ```text
 ▹ FlowChain AI → traffic prediction, signal sync, rerouting
