@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+<style>text{font-family:Consolas,Menlo,monospace}
+.lane{stroke:#c9d1d9;stroke-width:3;stroke-dasharray:30 24;animation:road 1s linear infinite}
+@keyframes road{to{stroke-dashoffset:-54}}</style>
+<rect width="1200" height="240" rx="18" fill="#0d1117"/>
+<text x="40" y="40" font-size="22" font-weight="700" fill="#70a5fd">FLOWCHAIN AI · predictive green corridor (concept)</text>
+<rect y="130" width="1200" height="70" fill="#21262d"/>
+<line class="lane" x1="0" y1="165" x2="1200" y2="165"/>
+<rect x="236" y="62" width="28" height="52" rx="8" fill="#161b22" stroke="#30363d"/><line x1="250" y1="114" x2="250" y2="130" stroke="#8b949e" stroke-width="3"/>
+<circle cx="250" cy="76" r="8" fill="#ff5f56"><animate attributeName="opacity" values="1;0.15;1;1" keyTimes="0;0.01;0.258;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="250" cy="100" r="8" fill="#27c93f"><animate attributeName="opacity" values="0.15;1;0.15;0.15" keyTimes="0;0.01;0.258;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/></circle>
+<rect x="466" y="62" width="28" height="52" rx="8" fill="#161b22" stroke="#30363d"/><line x1="480" y1="114" x2="480" y2="130" stroke="#8b949e" stroke-width="3"/>
+<circle cx="480" cy="76" r="8" fill="#ff5f56"><animate attributeName="opacity" values="1;0.15;1;1" keyTimes="0;0.192;0.45;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="480" cy="100" r="8" fill="#27c93f"><animate attributeName="opacity" values="0.15;1;0.15;0.15" keyTimes="0;0.192;0.45;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/></circle>
+<rect x="696" y="62" width="28" height="52" rx="8" fill="#161b22" stroke="#30363d"/><line x1="710" y1="114" x2="710" y2="130" stroke="#8b949e" stroke-width="3"/>
+<circle cx="710" cy="76" r="8" fill="#ff5f56"><animate attributeName="opacity" values="1;0.15;1;1" keyTimes="0;0.383;0.642;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="710" cy="100" r="8" fill="#27c93f"><animate attributeName="opacity" values="0.15;1;0.15;0.15" keyTimes="0;0.383;0.642;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/></circle>
+<rect x="926" y="62" width="28" height="52" rx="8" fill="#161b22" stroke="#30363d"/><line x1="940" y1="114" x2="940" y2="130" stroke="#8b949e" stroke-width="3"/>
+<circle cx="940" cy="76" r="8" fill="#ff5f56"><animate attributeName="opacity" values="1;0.15;1;1" keyTimes="0;0.575;0.833;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="940" cy="100" r="8" fill="#27c93f"><animate attributeName="opacity" values="0.15;1;0.15;0.15" keyTimes="0;0.575;0.833;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/></circle>
+<g><animateTransform attributeName="transform" type="translate" from="-100 0" to="1220 0" dur="6s" repeatCount="indefinite"/>
+<rect y="140" width="72" height="34" rx="5" fill="#f0f6fc"/><rect x="68" y="150" width="20" height="24" rx="4" fill="#f0f6fc"/>
+<path d="M30 147h8v7h7v8h-7v7h-8v-7h-7v-8h7z" fill="#ff5f56"/>
+<rect x="28" y="133" width="16" height="7" fill="#38bdae"><animate attributeName="fill" values="#38bdae;#ff5f56" calcMode="discrete" dur="0.5s" repeatCount="indefinite"/></rect>
+<circle cx="18" cy="176" r="9" fill="#010409" stroke="#8b949e" stroke-width="3"/><circle cx="68" cy="176" r="9" fill="#010409" stroke="#8b949e" stroke-width="3"/></g>
+<text x="600" y="225" text-anchor="middle" font-size="15" fill="#8b949e">YOLOv11 · LSTM · FastAPI · SUMO</text></svg>
