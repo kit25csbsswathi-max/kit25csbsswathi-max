@@ -4,33 +4,40 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/swathi-t-a02b8a37b)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kit25csbsswathi@gmail.com)
-![Profile views](https://komarev.com/ghpvc/?username=kit25csbsswathi-max&style=for-the-badge&color=70a5fd)
+![Profile views](https://komarev.com/ghpvc/?username=kit25csbsswathi-max&style=for-the-badge&color=b05b44)
 
 </div>
 
-## About Me
+<div align="center">
+
+| <h2>9.69</h2>CGPA | <h2>230+</h2>LeetCode solved | <h2>372</h2>Day CodeChef streak | <h2>11</h2>Certifications |
+|:-:|:-:|:-:|:-:|
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=1f2a44&height=90&text=About%20Me&fontSize=38&fontColor=f5f0e8" alt="About Me"/>
+
 
 ### Hi there, I'm Swathi T 👋
 
 I'm a **Computer Science and Business Systems** student at KIT Coimbatore who enjoys turning real problems into working software. My projects span **emergency traffic, elderly safety, agricultural waste and personal finance**.
 
- &nbsp;**CGPA 9.69/10** · B.Tech CSBS (2025–2029)
+#### 🎓 &nbsp;**CGPA 9.69/10** · B.Tech CSBS (2025–2029)
 
- &nbsp;Now building **FlowChain AI** for faster ambulance routes
+#### 💼 &nbsp;**Web Development Intern** at InAmigos Foundation, built 2 websites
 
- &nbsp;**Web Development Intern** at InAmigos Foundation, built 2 websites
+#### 🧩 &nbsp;**230+ LeetCode** problems · **372-day** CodeChef streak
 
- &nbsp;**230+ LeetCode** problems · **372-day** CodeChef streak
+#### 🏆 &nbsp;**First Prize** in a national-level paper presentation
 
- &nbsp;**First Prize** in a national-level paper presentation
+#### 📚 &nbsp;Core strengths: **DSA, OOP, Operating Systems, problem solving**
 
- &nbsp;Core strengths: **DSA, OOP, Operating Systems, problem solving**
+#### 📍 &nbsp;Salem, Tamil Nadu
 
- &nbsp;Salem, Tamil Nadu
+> 💡 *Build, solve, repeat.*
 
->  *Build, solve, repeat.*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=1f2a44&height=90&text=Tech%20Stack&fontSize=38&fontColor=f5f0e8" alt="Tech Stack"/>
 
-## Tech Stack
 
 <div align="center">
 
@@ -42,20 +49,22 @@ I'm a **Computer Science and Business Systems** student at KIT Coimbatore who en
 
 </div>
 
-## GitHub Stats
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=1f2a44&height=90&text=GitHub%20Stats&fontSize=38&fontColor=f5f0e8" alt="GitHub Stats"/>
+
 
 <div align="center">
-<a href="https://github.com/kit25csbsswathi-max"><img height="170" src="https://github-stats-extended.vercel.app/api?username=kit25csbsswathi-max&show_icons=true&include_all_commits=true&icon_color=bf91f3&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&border_radius=10" alt="GitHub stats"/></a>
-<a href="https://github.com/kit25csbsswathi-max"><img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kit25csbsswathi-max&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&border_radius=10" alt="Top languages"/></a>
+<a href="https://github.com/kit25csbsswathi-max"><img height="170" src="https://github-stats-extended.vercel.app/api?username=kit25csbsswathi-max&show_icons=true&include_all_commits=true&icon_color=c58b6c&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=b05b44&text_color=c9d1d9&border_radius=10" alt="GitHub stats"/></a>
+<a href="https://github.com/kit25csbsswathi-max"><img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kit25csbsswathi-max&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=b05b44&text_color=c9d1d9&border_radius=10" alt="Top languages"/></a>
 
-<img src="https://streak-stats.demolab.com?user=kit25csbsswathi-max&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="Streak"/>
+<img src="https://streak-stats.demolab.com?user=kit25csbsswathi-max&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=B05B44&fire=C58B6C&currStreakLabel=B05B44&sideLabels=8A7F72&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="Streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kit25csbsswathi-max&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kit25csbsswathi-max&theme=tokyo-night&bg_color=0d1117&color=b05b44&line=c58b6c&point=8a7f72&area=true&hide_border=true" alt="Activity graph"/>
 
 <img src="https://github-profile-trophy.vercel.app/?username=kit25csbsswathi-max&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="Trophies"/>
 </div>
 
-## Experience
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=1f2a44&height=90&text=Experience&fontSize=38&fontColor=f5f0e8" alt="Experience"/>
+
 
 <details>
 <summary><b>InAmigos Foundation</b> | Web Development Intern | 25 May 2026 – 07 Jun 2026</summary>
@@ -68,53 +77,49 @@ I'm a **Computer Science and Business Systems** student at KIT Coimbatore who en
 
 </details>
 
-## Featured Projects
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=1f2a44&height=90&text=Featured%20Projects&fontSize=38&fontColor=f5f0e8" alt="Featured Projects"/>
 
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/kit25csbsswathi-max"> FlowChain AI</a></h3>
+<h3 align="center"><a href="https://github.com/kit25csbsswathi-max">🚑 FlowChain AI</a></h3>
 <p align="center">Predictive green corridor for emergency vehicles (ongoing)</p>
 <p align="center"><code>YOLOv11</code> <code>LSTM</code> <code>FastAPI</code> <code>SUMO</code></p>
 </td>
 <td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/kit25csbsswathi-max"> VigilantAI</a></h3>
+<h3 align="center"><a href="https://github.com/kit25csbsswathi-max">👵 VigilantAI</a></h3>
 <p align="center">Offline elderly monitoring with fall detection and alerts</p>
 <p align="center"><code>Python</code> <code>OpenCV</code> <code>MediaPipe</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/kit25csbsswathi-max"> RESYNTRA</a></h3>
+<h3 align="center"><a href="https://github.com/kit25csbsswathi-max">🌾 RESYNTRA</a></h3>
 <p align="center">Material discovery from agricultural waste</p>
 <p align="center"><code>Python</code> <code>Machine Learning</code></p>
 </td>
 <td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/kit25csbsswathi-max"> Smart Expense Tracker</a></h3>
+<h3 align="center"><a href="https://github.com/kit25csbsswathi-max">💰 Smart Expense Tracker</a></h3>
 <p align="center">Console budget analyzer with reports and alerts</p>
 <p align="center"><code>Java</code> <code>OOP</code> <code>Collections</code></p>
 </td>
 </tr>
 </table>
 
-## Achievements
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=1f2a44&height=90&text=Achievements&fontSize=38&fontColor=f5f0e8" alt="Achievements"/>
 
-<div align="center">
 
-| | Achievement | Details |
-|:-:|:--|:--|
-| Paper Presentation | First Prize, national-level symposium, Hindusthan College of Engineering and Technology |
-| Coimbatore Innovation Hackathon | Top 50 shortlist, Rathinam Technical Campus |
-| Sprintathon and Smart Move Hackathon | Finalist, KIT |
-| [LeetCode](https://leetcode.com/u/zvOca8H1KH/) | 230+ solved, 400+ submissions, contest rating 1099 |
-| [CodeChef](https://share.google/yDZvyGFBl7wwin0Oo) | Rating 1022 (highest 1351), 372-day streak, global rank 133431, country rank 129328 |
-
-</div>
+| Achievement | Details |
+|:--|:--|
+| <h3>🥇 First Prize</h3> | Paper presentation at a national-level symposium, Hindusthan College of Engineering and Technology |
+| <h3>🚀 Top 50</h3> | Coimbatore Innovation Hackathon, Rathinam Technical Campus |
+| <h3>🏁 Finalist</h3> | Sprintathon and Smart Move Hackathon, KIT |
+| <h3>💻 [LeetCode](https://leetcode.com/u/zvOca8H1KH/)</h3> | 230+ solved, 400+ submissions, contest rating 1099 |
+| <h3>🔥 [CodeChef](https://share.google/yDZvyGFBl7wwin0Oo)</h3> | Rating 1022 (highest 1351), 372-day streak, global rank 133431, country rank 129328 |
 
 <details>
-<summary><b>Certifications (11)</b></summary>
+<summary><h3>📜 View all 11 certifications</h3></summary>
 
 - NPTEL: [Programming in Java (Elite + Silver)](https://drive.google.com/file/d/1WAtigMAVe-nFa07fOQBKRc7BPQzgchKf/view)
 - NPTEL: [Algorithmic Graph Theory and Data Structures (Elite)](https://drive.google.com/file/d/1sLevMXSxyGJAWWryoULNxLV5wT2RDn8t/view)
@@ -130,20 +135,17 @@ I'm a **Computer Science and Business Systems** student at KIT Coimbatore who en
 
 </details>
 
-## Education
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=1f2a44&height=90&text=Education&fontSize=38&fontColor=f5f0e8" alt="Education"/>
+
 
 <div align="center">
 
-| Degree | Institution | Year | Score |
-|:--|:--|:--|:--|
-| B.Tech CSBS | KIT – Kalaignar Karunanidhi Institute of Technology, Coimbatore | 2025–2029 | CGPA 9.69/10 |
+### 🎓 B.Tech, Computer Science and Business Systems
+
+**KIT – Kalaignar Karunanidhi Institute of Technology, Coimbatore**
+
+### 2025 – 2029 &nbsp;·&nbsp; CGPA 9.69 / 10
 
 </div>
 
-## Currently Working On
-
-```text
-▹ FlowChain AI → traffic prediction, signal sync, rerouting
-▹ Core CS      → DSA, OOP, Operating Systems
-```
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1f2a44&height=130&section=footer&text=Thanks%20for%20visiting&fontSize=28&fontColor=f5f0e8" alt="Thanks for visiting"/>
