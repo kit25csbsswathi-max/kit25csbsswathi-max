@@ -14,21 +14,21 @@
 
 I'm a **Computer Science and Business Systems** student at KIT Coimbatore who enjoys turning real problems into working software. My projects span **emergency traffic, elderly safety, agricultural waste and personal finance**.
 
-🎓 &nbsp;**CGPA 9.69/10** · B.Tech CSBS (2025–2029)
+ &nbsp;**CGPA 9.69/10** · B.Tech CSBS (2025–2029)
 
-🚀 &nbsp;Now building **FlowChain AI** for faster ambulance routes
+ &nbsp;Now building **FlowChain AI** for faster ambulance routes
 
-💼 &nbsp;**Web Development Intern** at InAmigos Foundation, built 2 websites
+ &nbsp;**Web Development Intern** at InAmigos Foundation, built 2 websites
 
-🧩 &nbsp;**230+ LeetCode** problems · **372-day** CodeChef streak
+ &nbsp;**230+ LeetCode** problems · **372-day** CodeChef streak
 
-🏆 &nbsp;**First Prize** in a national-level paper presentation
+ &nbsp;**First Prize** in a national-level paper presentation
 
-📚 &nbsp;Core strengths: **DSA, OOP, Operating Systems, problem solving**
+ &nbsp;Core strengths: **DSA, OOP, Operating Systems, problem solving**
 
-📍 &nbsp;Salem, Tamil Nadu
+ &nbsp;Salem, Tamil Nadu
 
-> 💡 *Build, solve, repeat.*
+>  *Build, solve, repeat.*
 
 ## Tech Stack
 
@@ -70,29 +70,29 @@ I'm a **Computer Science and Business Systems** student at KIT Coimbatore who en
 
 ## Featured Projects
 
-<img width="100%" src="corridor.svg" alt="FlowChain AI green corridor concept animation"/>
+
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/kit25csbsswathi-max">🚑 FlowChain AI</a></h3>
+<h3 align="center"><a href="https://github.com/kit25csbsswathi-max"> FlowChain AI</a></h3>
 <p align="center">Predictive green corridor for emergency vehicles (ongoing)</p>
 <p align="center"><code>YOLOv11</code> <code>LSTM</code> <code>FastAPI</code> <code>SUMO</code></p>
 </td>
 <td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/kit25csbsswathi-max">👵 VigilantAI</a></h3>
+<h3 align="center"><a href="https://github.com/kit25csbsswathi-max"> VigilantAI</a></h3>
 <p align="center">Offline elderly monitoring with fall detection and alerts</p>
 <p align="center"><code>Python</code> <code>OpenCV</code> <code>MediaPipe</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/kit25csbsswathi-max">🌾 RESYNTRA</a></h3>
+<h3 align="center"><a href="https://github.com/kit25csbsswathi-max"> RESYNTRA</a></h3>
 <p align="center">Material discovery from agricultural waste</p>
 <p align="center"><code>Python</code> <code>Machine Learning</code></p>
 </td>
 <td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/kit25csbsswathi-max">💰 Smart Expense Tracker</a></h3>
+<h3 align="center"><a href="https://github.com/kit25csbsswathi-max"> Smart Expense Tracker</a></h3>
 <p align="center">Console budget analyzer with reports and alerts</p>
 <p align="center"><code>Java</code> <code>OOP</code> <code>Collections</code></p>
 </td>
@@ -105,11 +105,11 @@ I'm a **Computer Science and Business Systems** student at KIT Coimbatore who en
 
 | | Achievement | Details |
 |:-:|:--|:--|
-| 🥇 | Paper Presentation | First Prize, national-level symposium, Hindusthan College of Engineering and Technology |
-| 🚀 | Coimbatore Innovation Hackathon | Top 50 shortlist, Rathinam Technical Campus |
-| 🏁 | Sprintathon and Smart Move Hackathon | Finalist, KIT |
-| 💻 | [LeetCode](https://leetcode.com/u/zvOca8H1KH/) | 230+ solved, 400+ submissions, contest rating 1099 |
-| 🔥 | [CodeChef](https://share.google/yDZvyGFBl7wwin0Oo) | Rating 1022 (highest 1351), 372-day streak, global rank 133431, country rank 129328 |
+| Paper Presentation | First Prize, national-level symposium, Hindusthan College of Engineering and Technology |
+| Coimbatore Innovation Hackathon | Top 50 shortlist, Rathinam Technical Campus |
+| Sprintathon and Smart Move Hackathon | Finalist, KIT |
+| [LeetCode](https://leetcode.com/u/zvOca8H1KH/) | 230+ solved, 400+ submissions, contest rating 1099 |
+| [CodeChef](https://share.google/yDZvyGFBl7wwin0Oo) | Rating 1022 (highest 1351), 372-day streak, global rank 133431, country rank 129328 |
 
 </div>
 
